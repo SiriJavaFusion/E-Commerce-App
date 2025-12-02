@@ -1,0 +1,153 @@
+/* Main container */
+.cart-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.cart-container h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Empty cart message */
+.cart-container p {
+  text-align: center;
+  font-size: 18px;
+  color: #777;
+}
+
+/* Each cart item */
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  margin-bottom: 15px;
+  background-color: #fafafa;
+  border-radius: 10px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Product image */
+.cart-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background-color: #fff;
+}
+
+/* Info section */
+.info {
+  flex: 1;
+  margin-left: 20px;
+}
+
+.info h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #444;
+}
+
+.info p {
+  margin: 5px 0;
+  color: #777;
+}
+
+/* Quantity box */
+.qty-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.qty-box button {
+  width: 32px;
+  height: 32px;
+  font-size: 18px;
+  background-color: #ddd;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.qty-box button:hover {
+  background-color: #ccc;
+}
+
+.qty-box span {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Remove button */
+.remove-btn {
+  background-color: #ff4c4c;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.remove-btn:hover {
+  background-color: #e04343;
+}
+
+/* Cart footer */
+.cart-footer {
+  margin-top: 20px;
+  padding: 20px;
+  border-top: 2px solid #eee;
+  text-align: center;
+}
+
+.cart-footer h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.clear-btn {
+  background-color: #000;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.clear-btn:hover {
+  background-color: #333;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .cart-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .info {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  .remove-btn {
+    margin-top: 10px;
+  }
+}

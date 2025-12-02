@@ -1,0 +1,107 @@
+{
+  "products": [
+    {
+      "id": "0637",
+      "name": "Ring",
+      "price": 540002,
+      "category": "Pltinum",
+      "image": "https://a.1stdibscdn.com/34-carat-retro-diamond-platinum-bracelet-for-sale/1121189/j_75178821568450261460/7517882_master.jpg",
+      "description": "Items Similar to\n34 Carat Diamond Platinum Scroll Bracelet"
+    },
+    {
+      "id": "433f",
+      "name": "Necklace",
+      "price": 1200000,
+      "category": "Gold",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.a89TsVD1ROvnY44--yhSsgHaHa?pid=Api&P=0&h=180",
+      "description": "324,600+ Gold Jewelry Stock Photos, Pictures & Royalty-Free Images - iStock | Gold jewelry on white, Pile of gold jewelry, Gold jewelry on model"
+    },
+    {
+      "id": "e27a",
+      "name": "HipBelt",
+      "price": 3000000,
+      "category": "Gold",
+      "image": "https://i.ytimg.com/vi/QEno_f8zNZA/maxresdefault.jpg",
+      "description": ""
+    },
+    {
+      "id": "90b9",
+      "name": "bracelet",
+      "price": 1000000,
+      "category": "Platinum",
+      "image": "http://antonjewellery.com/cdn/shop/files/SAJW23-17-EM0.10-PLT-FINAL-1.jpg?v=1754458384",
+      "description": "Riviera Emerald Cut Diamond Half Eternity Ring | Platinum"
+    },
+    {
+      "id": "bfe3",
+      "name": "Earrings ",
+      "price": 50000,
+      "category": "Gold",
+      "image": "https://static.independent.co.uk/2022/10/27/11/Tarnish%20free%20jewellery%20copy-3.jpg",
+      "description": "Budget buy\nMaterial: 18 carat gold plated stainless steel\n"
+    },
+    {
+      "id": "b889",
+      "name": "Bangles",
+      "price": 650000,
+      "category": "Gold",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.a3RN-S4i3gNViLiUXuYcLQHaE7?pid=Api&P=0&h=180",
+      "description": ""
+    },
+    {
+      "id": "4b1f",
+      "name": "Choker",
+      "price": 300000,
+      "category": "gold",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.vAaJhsqjhWrwpmrlOFq4dwHaHH?pid=Api&P=0&h=180",
+      "description": ""
+    },
+    {
+      "id": "8832",
+      "name": "Ring",
+      "price": 920000,
+      "category": "Diamond",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.6NZ2fig6qQNsnLPeb6zJmQHaHa?pid=Api&P=0&h=180",
+      "description": "2k gold antique long necklace with Lakshmi pendant paired with matching jhumkas by Aabushan Jewellery."
+    }
+  ],
+  "cart": [
+    {
+      "id": "90b9",
+      "name": "bracelet",
+      "price": 1000000,
+      "category": "Platinum",
+      "image": "http://antonjewellery.com/cdn/shop/files/SAJW23-17-EM0.10-PLT-FINAL-1.jpg?v=1754458384",
+      "description": "Riviera Emerald Cut Diamond Half Eternity Ring | Platinum",
+      "quantity": 1
+    },
+    {
+      "id": "e27a",
+      "name": "HipBelt",
+      "price": 3000000,
+      "category": "Gold",
+      "image": "https://i.ytimg.com/vi/QEno_f8zNZA/maxresdefault.jpg",
+      "description": "",
+      "quantity": 1
+    },
+    {
+      "id": "433f",
+      "name": "Necklace",
+      "price": 1200000,
+      "category": "Gold",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.a89TsVD1ROvnY44--yhSsgHaHa?pid=Api&P=0&h=180",
+      "description": "324,600+ Gold Jewelry Stock Photos, Pictures & Royalty-Free Images - iStock | Gold jewelry on white, Pile of gold jewelry, Gold jewelry on model",
+      "quantity": 1
+    },
+    {
+      "id": "0637",
+      "name": "Ring",
+      "price": 540002,
+      "category": "Pltinum",
+      "image": "https://a.1stdibscdn.com/34-carat-retro-diamond-platinum-bracelet-for-sale/1121189/j_75178821568450261460/7517882_master.jpg",
+      "description": "Items Similar to\n34 Carat Diamond Platinum Scroll Bracelet",
+      "quantity": 1
+    }
+  ],
+  "users":[]
+}

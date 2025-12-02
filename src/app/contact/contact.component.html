@@ -1,0 +1,39 @@
+<div class="contact-container">
+
+  <h2>Contact Us</h2>
+
+  <p class="intro">
+    We'd love to hear from you!  
+    Feel free to reach out for any product inquiries, custom orders, or support.
+  </p>
+
+  <div class="contact-box">
+
+    <div class="left">
+      <h3>📍 Our Store</h3>
+      <p>SiriTrendz Jewellery</p>
+      <p>Tansi Nagar ,Tamil Nadu</p>
+      <p>Phone: +91 98765 43210</p>
+      <p>Email: support@siriTrendzjewels.com</p>
+    </div>
+
+    <div class="right">
+      <h3>Send Us a Message</h3>
+
+      <form (ngSubmit)="submitForm()">
+        <input type="text" placeholder="Your Name" [(ngModel)]="name" name="name" required>
+
+        <input type="email" placeholder="Your Email" [(ngModel)]="email" name="email" required>
+
+        <textarea placeholder="Your Message" [(ngModel)]="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+      <p class="success" *ngIf="successMsg">{{successMsg}}</p>
+    </div>
+
+  </div>
+
+</div>
+

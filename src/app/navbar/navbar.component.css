@@ -1,0 +1,77 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: black;
+    padding: 15px 40px;
+    color: white;
+    position: sticky;
+    top:0;
+    z-index:1000;
+}
+.logo{
+    font-size: 26px;
+    font-weight: bold;
+    color: gold;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+}
+.nav-links li a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.nav-links li a:hover{
+    color: gold;
+}
+
+.resposiveBar{
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+.resposiveBar span{
+    height: 3px;
+    width: 25px;
+    background:white;
+    margin: 4px 0;
+    transition: 0.4s;
+}
+
+.logbtn{
+    background-color:rgb(120, 115, 115);
+    height: 30px;
+    color: white;
+    border: 2px solid white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+@media(max-width:700px){
+    .nav-links{
+    position: absolute;
+    top: 41px;
+    background: rgb(28, 27, 27);
+    flex-direction: row;
+    text-align: left;
+    padding: 20px;
+    transform: translatey(10%);
+    transition: 0.3s;
+    margin: 15px 0px 0px -40px;
+    border: 2px solid bisque ;
+
+    }
+ .nav-links.active{
+    transform: translate(0);
+ }
+ .resposiveBar{
+    display: flex;
+ }
+
+}
+

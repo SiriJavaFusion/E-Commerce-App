@@ -1,0 +1,16 @@
+<nav class="navbar">
+<div class="logo">SiriTrendz</div>
+
+<ul class="nav-links" [class.active]="menu" >
+  <li><a routerLink="/home">Home</a></li>
+  <li><a routerLink="/addproducts">Add Products</a></li>
+  <li><a routerLink="/products">Products</a></li>
+  <li><a routerLink="/cart">Cart</a></li>
+</ul>
+<div class="responsiveBar" (click)="toggleMenu()">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+<button (click)="logout()" class="logbtn">Logout</button>
+</nav>

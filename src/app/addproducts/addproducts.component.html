@@ -1,0 +1,14 @@
+<h2>Add New Product</h2>
+<form [formGroup]="form" class="form">
+  <label for="">Name</label>
+  <input formControlName="name" placeholder="Product Name">
+  <label for="">Price</label>
+  <input formControlName="price" placeholder="Price">
+  <label for="">Category</label>
+  <input formControlName="category" placeholder="Category">
+  <label for="">Image</label>
+  <input formControlName="image" placeholder="Image URL">
+  <textarea formControlName="description" placeholder="Description"></textarea>
+  <button (click)="addProducts()">Add Product</button>
+</form>
+

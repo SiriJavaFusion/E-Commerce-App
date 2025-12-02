@@ -1,0 +1,98 @@
+
+<main>
+  <h1>All Products</h1>
+  <div class="products-grid">
+    <div class="product-card" *ngFor="let product of products">
+      <img [src]="product.image" [alt]="product.name">
+      <h3>{{ product.name }}</h3>
+      <p>Category: {{ product.category }}</p>
+      <p>Price: ₹{{ product.price }}</p>
+      <button (click)="addToCart(product)">Add to Cart</button>
+    </div>
+  </div>
+</main>
+
+
+<!-- /******************************************/ -->
+<!-- <main>
+    <div class="products-grid">
+      
+      <div class="product-card">
+        <img src="../../assets/images/ring.jpeg" alt="Gold Ring">
+        <h3>Gold Ring</h3>
+        <p>Price: ₹10,000</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="../../assets/images/silver necklace.jpeg" alt="Silver Necklace">
+        <h3>Silver Necklace</h3>
+        <p>Price: ₹5,000</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="../../assets/images/diamond ring.jpeg" alt="Diamond Earrings">
+        <h3>Diamond Earrings</h3>
+        <p>Price: ₹20,000</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="../../assets/images/bang2.jpeg" alt="gold bangles">
+        <h3>Gold Bangles</h3>
+        <p>Price: ₹15,000</p>
+        <button>Add to Cart</button>
+      </div>
+
+       <div class="product-card">
+        <img src="../../assets/images/neckless.jpeg" alt="Gold Necklace">
+        <h3>Gold Necklace</h3>
+        <p>Price: ₹5,000</p>
+        <button>Add to Cart</button>
+      </div>
+       <div class="product-card">
+        <img src="../../assets/images/earrings.jpeg" alt="Gold Earrings">
+        <h3>Gold Earring</h3>
+        <p>Price: ₹5,000</p>
+        <button>Add to Cart</button>
+      </div>
+       <div class="product-card">
+        <img src="../../assets/images/bracelet.jpeg" alt="bracelet">
+        <h3>Gold Bracelet</h3>
+        <p>Price: ₹50,000</p>
+        <button>Add to Cart</button>
+      </div>
+       <div class="product-card">
+        <img src="../../assets/images/ring.jpeg" alt="Ring">
+        <h3>Gold Ring</h3>
+        <p>Price: ₹45,000</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="../../assets/images/er2.jpeg" alt="Earrings">
+        <h3>Gold Earrings</h3>
+        <p>Price: ₹45,000</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="../../assets/images/bangle.jpeg" alt="bangles">
+        <h3>Gold bangles</h3>
+        <p>Price: ₹45,000</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="../../assets/images/platinum bracelet.jpeg" alt="platinum bracelet">
+        <h3>Platinum Bracelet</h3>
+        <p>Price: ₹45,000</p>
+        <button>Add to Cart</button>
+      </div>
+       <div class="product-card">
+        <img src="../../assets/images/neck3.jpeg" alt="necklace">
+        <h3>Gold Necklace</h3>
+        <p>Price: ₹45,000</p>
+        <button (click)="addToCart()">Add to Cart</button>
+      </div>
+      </div>
+      </main> -->
